@@ -1,0 +1,5 @@
+.dockerignore
+node-modules
+npm-debug.logs
+build
+dockerfile
